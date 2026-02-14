@@ -1,0 +1,7 @@
+{
+  "name": "TrueFit 3D",
+  "description": "A next-generation AI Virtual Fitting Room application offering B2C and B2B solutions for perfect sizing and style recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
